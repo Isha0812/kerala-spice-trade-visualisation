@@ -1,0 +1,11 @@
+Port,Region,Country,Latitude,Longitude,Era,Main_Commodities,Trade_Volume,Connected_To,Historical_Note
+Kozhikode,Kerala,India,11.2588,75.7804,Roman,Spices,8,Alexandria,Important spice port for Roman trade
+Kochi,Kerala,India,9.9312,76.2673,Arab,Spices and textiles,9,Aden,Key hub connecting Arab traders
+Kayamkulam,Kerala,India,9.18,76.53,Chinese,Silk,6,Guangzhou,Known for Chinese trade via maritime route
+Alexandria,Africa,Egypt,31.2001,29.9187,Roman,Grain and wine,7,Kozhikode,Major Roman port
+Rome,Europe,Italy,41.9028,12.4964,Roman,Artifacts,5,Kozhikode,Final destination for Roman trade
+Aden,Arabia,Yemen,12.7855,45.0187,Arab,Incense and spices,7,Kochi,Strategic Arabian port
+Guangzhou,Asia,China,23.1291,113.2644,Chinese,Silk and ceramics,8,Kayamkulam,Chinese trade hub
+Colombo,Sri Lanka,Sri Lanka,6.9271,79.8612,All,Cinnamon,5,Kochi,Kochi-Colombo spice route
+Muscat,Arabia,Oman,23.588,58.3829,Arab,Frankincense,6,Kochi,Intermediate Arab port
+Malacca,Asia,Malaysia,2.1896,102.2501,Chinese,Pearls and tin,5,Kayamkulam,Intermediate Chinese trade port
